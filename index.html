@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Augium · Central de marca</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <img src="img/marca.svg" alt="Augium">
+  <button id="abrir" aria-expanded="false" aria-controls="lateral">Menu</button>
+</header>
+<aside class="lateral" id="lateral">
+  <a href="#inicio" class="logo"><img src="img/marca.svg" alt="Augium"><span>Central de marca</span></a>
+  <nav>
+    <a href="#inicio">Visão geral</a>
+    <p>Identidade</p>
+    <a href="#logos">Logos</a>
+    <a href="#fundos">Logos sobre fundos</a>
+    <a href="#cores">Cores</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#padrao">Padrão gráfico</a>
+    <p>Uso</p>
+    <a href="#regras">Regras de uso</a>
+    <a href="#aplicacoes">Aplicações</a>
+    <a href="#downloads">Downloads</a>
+  </nav>
+  <a class="botao cheio" href="zip/augium-kit-completo.zip" download>Baixar kit completo</a>
+  <small>Manual da marca · versão 1.1</small>
+</aside>
+
+<main>
+<section id="inicio" class="heroi">
+  <div class="heroi-texto">
+    <p class="rotulo">Augium · Assessoria Contábil</p>
+    <h1>Leveza, precisão <em>e potência.</em></h1>
+    <p>Tudo o que a marca usa, em um só lugar: logos para baixar, cores para copiar com um clique, fonte e regras de uso.</p>
+    <p class="acoes"><a class="botao cheio" href="#logos">Ver os logos</a><a class="botao" href="docs/augium-manual-da-marca.pdf" download>Baixar manual (PDF)</a></p>
+  </div>
+  <div class="heroi-marca"><img src="img/assinatura.svg" alt="Assinatura Augium"></div>
+  <div class="atalhos" id="atalhos"></div>
+</section>
+
+<section id="logos">
+  <p class="rotulo">Identidade</p><h2>Logos</h2>
+  <p class="intro">A assinatura principal vem primeiro. SVG e PDF são vetores (site, Figma, gráfica); PNG não tem fundo (redes, documentos). No SVG também dá para copiar o código.</p>
+  <div class="filtros">
+    <div class="abas" data-filtro="tipo">
+      <button data-v="assinatura" class="on">Assinatura principal</button>
+      <button data-v="reduzida">Reduzida</button>
+      <button data-v="simbolo">Símbolo</button>
+      <button data-v="logotipo">Logotipo</button>
+    </div>
+    <label><input type="checkbox" id="registro"> Com marca de registro ®</label>
+    <a class="botao" id="zip-tipo" download>Baixar este grupo (.zip)</a>
+  </div>
+  <div class="grade" id="grade-logos"></div>
+</section>
+
+<section id="fundos">
+  <p class="rotulo">Identidade</p><h2>Logos sobre fundos</h2>
+  <p class="intro">Combinações liberadas, já com o fundo aplicado. Contraste mínimo de 3:1. Exceção aprovada: ave em âmbar sobre off-white ou branco, com o nome em cor escura.</p>
+  <div class="filtros">
+    <div class="abas" data-filtro="fpeca">
+      <button data-v="assinatura" class="on">Assinatura</button>
+      <button data-v="simbolo">Símbolo</button>
+    </div>
+    <div class="abas" data-filtro="fundo" id="abas-fundo"></div>
+    <a class="botao" href="zip/augium-sobre-fundos.zip" download>Baixar todas (.zip)</a>
+  </div>
+  <div class="grade" id="grade-fundos"></div>
+</section>
+
+<section id="cores">
+  <p class="rotulo">Identidade</p><h2>Cores</h2>
+  <p class="intro">Aubergine na base, âmbar no detalhe. Clique em qualquer valor para copiar.</p>
+  <div class="proporcao" id="proporcao"></div>
+  <div class="paleta" id="paleta"></div>
+  <div class="gradiente">
+    <div><h3>Gradiente Dourado</h3><p>Destaques pontuais. Nunca como fundo de texto longo.</p></div>
+    <div class="acoes">
+      <button class="botao copia" data-copia="#EED5A5">#EED5A5</button>
+      <button class="botao copia" data-copia="#DBA956">#DBA956</button>
+      <button class="botao copia" data-copia="linear-gradient(90deg, #EED5A5 0%, #DBA956 100%)">Copiar CSS</button>
+    </div>
+  </div>
+  <p class="acoes"><button class="botao" id="copiar-css">Copiar todas como variáveis CSS</button><button class="botao" id="copiar-hex">Copiar todos os HEX</button></p>
+</section>
+
+<section id="tipografia">
+  <p class="rotulo">Identidade</p><h2>Tipografia</h2>
+  <div class="fonte">
+    <div class="ag">Ag</div>
+    <div>
+      <h3>Figtree</h3>
+      <p>Para site, redes, apresentações, propostas e documentos. Gratuita, com licença OFL.</p>
+      <p class="pesos"><span style="font-weight:300">Light</span><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:600">SemiBold</span><span style="font-weight:700">Bold</span></p>
+      <p>Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz<br>0123456789 % &amp; ( ) , . : ; ?</p>
+      <p class="acoes">
+        <a class="botao cheio" href="zip/augium-fontes-figtree.zip" download>Baixar Figtree (.zip)</a>
+        <a class="botao" href="https://fonts.google.com/specimen/Figtree" target="_blank" rel="noopener">Google Fonts</a>
+        <button class="botao copia" data-copia="<link href=&quot;https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&amp;display=swap&quot; rel=&quot;stylesheet&quot;>">Copiar código para site</button>
+      </p>
+    </div>
+  </div>
+  <h3 class="sub">Hierarquia no digital</h3>
+  <div id="hierarquia"></div>
+  <p class="nota">A Power Grotesk aparece só no logotipo, que já vem desenhado nos arquivos. Ela não é distribuída aqui.</p>
+</section>
+
+<section id="padrao">
+  <p class="rotulo">Identidade</p><h2>Padrão gráfico</h2>
+  <p class="intro">Ladrilhos alternados de âmbar e aubergine, cada um com o símbolo na cor do vizinho. Todas as aves para o mesmo lado. Nunca atrás de texto.</p>
+  <div class="padrao" role="img" aria-label="Padrão gráfico Augium"></div>
+  <p class="acoes"><a class="botao cheio" href="img/augium-padrao.svg" download>Baixar ladrilho (SVG)</a><button class="botao" id="padrao-png">Baixar PNG 4000 px</button></p>
+</section>
+
+<section id="regras">
+  <p class="rotulo">Uso</p><h2>Regras de uso</h2>
+  <div class="tres">
+    <article><h4>Assinatura principal</h4><b>480 px · 70 mm</b><p>Largura mínima. Abaixo disso, use a reduzida.</p></article>
+    <article><h4>Assinatura reduzida</h4><b>100 px · 20 mm</b><p>Sem o descritor.</p></article>
+    <article><h4>Símbolo</h4><b>24 px · 6 mm</b><p>16 px só no favicon.</p></article>
+  </div>
+  <p class="intro">A área de proteção mede x, a altura do “u” do logotipo, em volta de toda a marca. Nenhum texto, imagem ou borda entra nesse espaço.</p>
+  <img class="pagina" src="img/manual-06.jpg" alt="Área de proteção e tamanho mínimo" loading="lazy">
+  <img class="pagina" src="img/manual-11.jpg" alt="Usos incorretos: não distorcer, girar, espelhar, trocar cores, usar sem contraste, reorganizar, aplicar efeitos ou trocar a fonte" loading="lazy">
+</section>
+
+<section id="aplicacoes">
+  <p class="rotulo">Uso</p><h2>Aplicações</h2>
+  <p class="intro">Referências de como a marca aparece. Clique para ampliar.</p>
+  <div class="duas" id="galeria"></div>
+</section>
+
+<section id="downloads">
+  <p class="rotulo">Arquivos</p><h2>Downloads</h2>
+  <div id="lista"></div>
+</section>
+<footer><img src="img/marca.svg" alt=""><span>Central de marca Augium · dezembro de 2026</span></footer>
+</main>
+
+<dialog id="zoom"><form method="dialog"><button class="botao">Fechar</button></form><img alt=""></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="catalogo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
